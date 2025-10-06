@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XOGAZ XGZ - SA-MP Gang</title>
+<style>
+    /* Background & body */
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: #0d0d0d;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    /* Container Box */
+    .container {
+        background: rgba(0,0,0,0.85);
+        border: 2px solid #7f00ff;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        max-width: 800px;
+        box-shadow: 0 0 20px #7f00ff;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        0% { box-shadow: 0 0 10px #7f00ff, 0 0 20px #7f00ff, 0 0 30px #ff00ff; }
+        100% { box-shadow: 0 0 20px #ff00ff, 0 0 30px #7f00ff, 0 0 40px #ff00ff; }
+    }
+
+    /* Title */
+    h1 {
+        font-size: 3em;
+        color: #ff00ff;
+        text-shadow: 0 0 5px #ff00ff, 0 0 10px #7f00ff;
+        margin-bottom: 20px;
+    }
+
+    /* Buttons */
+    .btn {
+        display: inline-block;
+        padding: 15px 30px;
+        margin: 10px;
+        font-size: 1.2em;
+        color: #fff;
+        background: linear-gradient(45deg, #7289da, #99aab5);
+        border: none;
+        border-radius: 10px;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+        box-shadow: 0 0 10px #7289da;
+    }
+    .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px #99aab5;
+    }
+
+    /* Server Section */
+    .server-section {
+        margin-top: 30px;
+        background: rgba(127,0,255,0.2);
+        padding: 20px;
+        border-radius: 12px;
+        border: 2px solid #ff00ff;
+        box-shadow: 0 0 15px #ff00ff;
+    }
+    .server-section h2 {
+        color: #ff00ff;
+        margin-bottom: 15px;
+        text-shadow: 0 0 5px #ff00ff, 0 0 10px #7f00ff;
+    }
+
+    /* Footer */
+    .footer {
+        margin-top: 25px;
+        font-size: 0.9em;
+        color: #aaa;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <h1>XOGAZ XGZ</h1>
+        <p>Welcome to our SA-MP gang! Join our Discord and connect with us!</p>
+
+        <!-- Discord Button -->
+        <a class="btn" href="https://discord.gg/NXT3JBnSsG" target="_blank">Join Gang Discord</a>
+
+        <!-- Gang Playing Servers Section -->
+        <div class="server-section">
+            <h2>GANG PLAYING SERVERS</h2>
+            <p>Join our servers' Discord to play with gang members:</p>
+            <a class="btn" href="https://discord.gg/e8gYPVZy35" target="_blank">Server 1 Discord</a>
+            <a class="btn" href="https://discord.gg/4hMBs4AjhC" target="_blank">Server 2 Discord</a>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 XOGAZ XGZ Gang | SA-MP Roleplay
+        </div>
+    </div>
+</body>
+  </html>
